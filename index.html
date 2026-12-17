@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mathematical Animations with Manim</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #0b0b0d;
+      color: #e9e6df;
+      line-height: 1.5;
+    }
+    header { max-width: 1100px; margin: 0 auto; padding: 40px 20px 8px; }
+    h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: -0.01em; }
+    header p { margin: 0; color: #a9a49a; max-width: 60ch; }
+    main {
+      max-width: 1100px; margin: 0 auto; padding: 24px 20px 48px;
+      display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    }
+    figure { margin: 0; background: #151517; border: 1px solid #26262a; border-radius: 14px; overflow: hidden; }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+    figcaption { padding: 12px 14px 14px; }
+    figcaption strong { display: block; font-size: 1rem; }
+    figcaption span { font-size: 0.88rem; color: #a9a49a; }
+    footer { text-align: center; color: #77736b; font-size: 0.85rem; padding: 0 20px 32px; }
+    a { color: #e0b86a; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mathematical Animations with Manim</h1>
+    <p>Calculus and geometry ideas animated in Python with the Manim library. Press play on any clip.</p>
+  </header>
+
+  <main>
+    <figure>
+      <video src="renders/derivatives.mp4#t=8" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Derivatives</strong><span>A tangent slides along f(x) = x³/3 while its slope traces f′(x) = x².</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/calculus-slopes.mp4#t=7" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Slopes of x² and x² + c</strong><span>Shifting a curve up or down never changes its slope.</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/riemann-sums.mp4#t=10" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Riemann sums</strong><span>Rectangles shrink from dx = 1 to dx = 0.01 and approach the area under the curve.</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/arc-length.mp4#t=9" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Arc length</strong><span>dL = √(1 + (dy/dx)²) dx, derived and shown on the curve.</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/surface-of-revolution.mp4#t=6" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Surface of revolution</strong><span>y = x²/4 sweeps a full turn to form a 3D surface.</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/helix-and-revolution.mp4#t=10" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Surface area by integration</strong><span>A helix, a rotating curve and the integral worked out step by step.</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/prism-net.mp4#t=3" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Prism and its net</strong><span>A 3D rectangular prism unfolds into its flat net.</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/3d-riemann-and-helix.mp4#t=8" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>3D scene and camera</strong><span>Riemann rectangles and a helix seen from an orbiting camera.</span></figcaption>
+    </figure>
+    <figure>
+      <video src="renders/vector-field.mp4#t=1" controls muted loop playsinline preload="metadata"></video>
+      <figcaption><strong>Vector field</strong><span>An arrow field that changes as its parameter grows.</span></figcaption>
+    </figure>
+  </main>
+
+  <footer>Made by Somnath Low with <a href="https://www.manim.community/" target="_blank" rel="noopener">Manim Community</a>.</footer>
+</body>
+</html>
